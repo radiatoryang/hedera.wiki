@@ -16,15 +16,15 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 ## tech support / troubleshooting
 **avoid making ivy objects into prefabs**
 - you can only paint in the scene with actual prefab instances; I have to disable all functions when editing the core prefab asset
-- instead, export ivy to .OBJ and use that file as the prefab
+- if you really need to re-use ivy meshes, you should export to .OBJ and _use the OBJ as the prefab_
 
-if ivy painting runs very slowly in the editor, you can try to speed it up:
+**if ivy painting runs very slowly in the editor, try this:**
 - paint only one stroke at a time
 - turn off ``Make Mesh During Painting During Growth``, and manually generate the meshes after growth simulation is done
 - increase ``Ivy Step Distance``, ``Ivy Leaf Size``, or ``Simplify %``
 - decrease ``Length``, ``Max Branches``, ``Smooth #``, or ``Leaf Density``
 
-to file a bug report, create an [Issue](https://github.com/radiatoryang/hedera/issues) and include:
+**to file a bug report,** create an [Issue](https://github.com/radiatoryang/hedera/issues) and include:
 - your operating system and Unity Editor version
 - what you were trying to do / how to reproduce the bug
 - the bad thing(s) that happen, any console messages or editor logs or screenshots
