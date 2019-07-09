@@ -38,6 +38,9 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 
 - **Length:** minimum and maximum growth length for each ivy branch
 - **Branch Chance %:** how likely a branch will branch, higher % means more frequent branching
+
+#### Extra Growth Options
+
 - **Max Branches:** hard limit on how many branches each ivy plant can have
 - **Step Distance:** how far ivy will try to move for each tick of the simulation, smaller values take up more memory and produce higher polycount meshes, while larger values will result in more "jagged" ivy that uses fewer vertices
 - **Float Length:** how much an ivy branch can "dangle" without any surface to cling to
@@ -47,6 +50,9 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 ### Growth AI: how ivy "AI" decides to grow
 
 - **Random Spread %:** how much ivy should randomly spread out and explore
+
+#### Extra AI Options
+
 - **Plant Follow %:** how much ivy should follow the general direction of your paint stroke / its own growth
 - **Gravity Weight %:** how much gravity should pull down floating or dangling branches
 - **Surface Cling %:** how much ivy should prioritize clinging onto surfaces
@@ -58,6 +64,9 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 - **Leaf Density %:** how much of each branch should be covered with leaves? higher values mean very bushy ivy plants
 - **Vertex Colors:** generates random vertex colors for each leaf quad, but make sure your shader supports vertex colors (fortunately, the default Hedera leaf shader does!)
 - **Branch Material, Leaf Material:** Hedera generates two meshes, a branch mesh and a leaf mesh, and these are the materials to apply to each mesh... if left blank, then it will use default Unity materials
+
+#### Extra Mesh Options
+
 - **Name:** the template for naming ivy mesh objects, {0} means "branch count" and {1} means "seed position"
 - **Batching Static:** set ivy meshes as batching static, so Unity can batch similar ivy meshes together
 - **Lighting Static:** set ivy meshes as lighting static, so Unity can lightmap the meshes... when enabled, will also generate lightmap UV2s for the ivy mesh... note that this usually looks pretty bad unless your lightmap resolution is high enough, consider using direct lighting or light probes instead
