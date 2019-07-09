@@ -10,7 +10,7 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 ## quickstart
 1. download the .unitypackage and import it into your Unity project
 2. in menu bar, go to ``Hedera > Open HederaExampleScene.unity``
-- in the example scene, select an ivy game object, click ``Start Painting``, and paint in scene view
+- select an ivy game object, click ``Start Painting Ivy``, and paint in scene view
 - once you're comfortable, try creating your own Ivy Profiles ``(Hedera > Create > Create New Ivy Profile...)`` and customize the settings
 
 ## tech support / troubleshooting
