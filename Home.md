@@ -28,13 +28,13 @@ to file a bug report, create an [Issue](https://github.com/radiatoryang/hedera/i
 - what you were trying to do / how to reproduce the bug
 - the bad thing(s) that happen, any console messages or editor logs or screenshots
 
-## Hedera interface
+# Hedera interface
 
 There are **a lot** of settings. It's very customizable, but it can seem overwhelming at first. My advice: just play with it. And remember, all the settings have very detailed tooltips in the inspector.
 
 <img width=150px hspace=16px align=left src=https://user-images.githubusercontent.com/2285943/60859566-3d51df00-a1e1-11e9-804e-028fa32db8ca.png>
 
-### Growth Sim: affects ivy's core structure.
+## Growth Sim: affects ivy's core structure.
 
 - **Length:** minimum and maximum growth length for each ivy branch
 - **Branch Chance %:** how likely a branch will branch, higher % means more frequent branching
@@ -47,9 +47,7 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 - **Cling Distance:** how far the ivy will detect a surface to cling onto
 - **Collision Mask:** which collision layers you can paint on, and which layers the ivy will collide with / cling onto... note that ivy ignores triggers
 
-***
-
-### Growth AI: how ivy "AI" decides to grow
+## Growth AI: how ivy "AI" decides to grow
 
 - **Random Spread %:** how much ivy should randomly spread out and explore
 
@@ -59,9 +57,7 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 - **Gravity Weight %:** how much gravity should pull down floating or dangling branches
 - **Surface Cling %:** how much ivy should prioritize clinging onto surfaces
 
-***
-
-### 3D Mesh Settings: how the ivy will look
+## 3D Mesh Settings: how the ivy will look
 
 - **Branch Thickness:** how thick the diameter of the branch mesh should be
 - **Leaf Size Radius:** the radial size of each leaf, smaller leaves mean more leaves (because it needs to generate more leaves to maintain the same ratio of Leaf Density)
