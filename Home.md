@@ -27,7 +27,7 @@ to file a bug report, create an [Issue](https://github.com/radiatoryang/hedera/i
 
 ## Hedera interface
 
-Here's what the ivy settings panel looks like. There are **a lot** of settings, and this tool is very customizable. It can seem overwhelming at first. The best way to understand it is to play with it! And remember, all the settings have very detailed tooltips in-editor. Just hover over the name of each setting.
+There are **a lot** of settings. It's very customizable, but it can seem overwhelming at first. My advice: just play with it. And remember, all the settings have very detailed tooltips in the inspector.
 
 <img width=150px hspace=16px align=left src=https://user-images.githubusercontent.com/2285943/60859566-3d51df00-a1e1-11e9-804e-028fa32db8ca.png>
 
