@@ -16,7 +16,7 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 ## tech support / troubleshooting
 
 visit [the full troubleshooting and workflow page](https://github.com/radiatoryang/hedera/wiki/Troubleshooting-and-workflow-tips) for details, but in summary:
-- avoid making ivy objects into prefabs, if you want to reuse ivy meshes then export to OBJ instead
+- avoid making ivy objects into prefabs; to reuse ivy meshes, export to OBJ instead
 - avoid painting ivy on non-convex mesh colliders, favor primitive colliders when possible
 - if painting runs slowly in the editor, there are ways of optimizing performance
 
