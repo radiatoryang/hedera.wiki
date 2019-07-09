@@ -47,6 +47,8 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 - **Cling Distance:** how far the ivy will detect a surface to cling onto
 - **Collision Mask:** which collision layers you can paint on, and which layers the ivy will collide with / cling onto... note that ivy ignores triggers
 
+***
+
 ### Growth AI: how ivy "AI" decides to grow
 
 - **Random Spread %:** how much ivy should randomly spread out and explore
@@ -56,6 +58,8 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 - **Plant Follow %:** how much ivy should follow the general direction of your paint stroke / its own growth
 - **Gravity Weight %:** how much gravity should pull down floating or dangling branches
 - **Surface Cling %:** how much ivy should prioritize clinging onto surfaces
+
+***
 
 ### 3D Mesh Settings: how the ivy will look
 
