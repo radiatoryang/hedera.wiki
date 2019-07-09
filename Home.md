@@ -14,12 +14,15 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 - once you're comfortable, try creating your own Ivy Profiles ``(Hedera > Create > Create New Ivy Profile...)`` and customize the settings
 
 ## tech support / troubleshooting
+
 **avoid making ivy objects into prefabs**
 - I tried to support this as best as I could, but in Unity 2018.3 or later, the new prefab workflow makes this pretty difficult
 - anyway, you can only paint in the scene with actual prefab instances; I have to disable all functions when editing the core prefab asset, at least until Unity 2020.x maybe ships with ["in-context prefab mode"](https://forum.unity.com/threads/in-context-prefab-mode-preview-build.694348/)
 - if you need to re-use ivy across multiple scenes, it's much cleaner to export to .OBJ and _use the OBJ as the prefab_
-    - the ivy's seed position is the mesh pivot origin
     - if you export OBJ into your project assets, Hedera can detect it and ask if you want to replace your ivy mesh with the OBJ mesh
+
+**avoid painting ivy on non-convex mesh colliders**
+- it's (mathematically, computationally) difficult to find the closest point on a non-convex mesh collider... Hedera just picks the closest mesh vertex, which will be glitchy on mesh colliders with sparse topology or long triangles
 
 **if ivy painting runs very slowly in the editor, try this:**
 - paint only one stroke at a time
@@ -40,15 +43,15 @@ There are **a lot** of settings. It's very customizable, but it can seem overwhe
 
 ## Growth Sim: affects ivy's core structure.
 
-- **Length:** minimum and maximum growth length for each ivy branch
+- **Length:** minimum and maximum growth length for a branch
 - **Branch Chance %:** how likely a branch will branch, higher % means more frequent branching
 
 #### Extra Growth Options
 
-- **Max Branches:** hard limit on how many branches each ivy plant can have
-- **Step Distance:** how far ivy will try to move for each tick of the simulation, smaller values take up more memory and produce higher polycount meshes, while larger values will result in more "jagged" ivy that uses fewer vertices
-- **Float Length:** how much an ivy branch can "dangle" without any surface to cling to
-- **Cling Distance:** how far the ivy will detect a surface to cling onto
+- **Max Branches:** hard limit on total branches each plant can have
+- **Step Distance:** how far ivy will try to move for each tick of the simulation, smaller values use more memory and produce higher polycount meshes, while larger values make more "jagged" ivy with fewer vertices
+- **Float Length:** how much a branch can "dangle" without any surface to cling to
+- **Cling Distance:** how far a branch can detect a surface to cling to
 - **Collision Mask:** which collision layers you can paint on, and which layers the ivy will collide with / cling onto... note that ivy ignores triggers
 
 ## Growth AI: how ivy "AI" decides to grow
