@@ -1,4 +1,4 @@
-Hedera is a 3D ivy painting tool for Unity. Here's the general workflow:
+Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 
 0. _Build a game level or 3D world, anything, even if it's just a cube. Ivy can't grow in mid-air on nothing._
 1. **Paint** the initial ivy and seed some plants, like a small clump or a long strand of ivy.
