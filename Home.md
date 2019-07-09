@@ -15,8 +15,9 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 
 ## tech support / troubleshooting
 **avoid making ivy objects into prefabs**
-- you can only paint in the scene with actual prefab instances; I have to disable all functions when editing the core prefab asset
-- if you really need to re-use ivy meshes, you should export to .OBJ and _use the OBJ as the prefab_
+- I tried to support this as best as I could, but in Unity 2018.3 or later, the new prefab workflow makes this pretty difficult
+- anyway, you can only paint in the scene with actual prefab instances; I have to disable all functions when editing the core prefab asset, at least until Unity 2020 maybe ships with "in-context" prefab editing
+- if you need to re-use ivy across multiple scenes, it's much cleaner to export to .OBJ and _use the OBJ as the prefab_
 
 **if ivy painting runs very slowly in the editor, try this:**
 - paint only one stroke at a time
