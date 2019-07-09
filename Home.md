@@ -15,20 +15,10 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 
 ## tech support / troubleshooting
 
-**avoid making ivy objects into prefabs**
-- I tried to support this as best as I could, but in Unity 2018.3 or later, the new prefab workflow makes this pretty difficult
-- anyway, you can only paint in the scene with actual prefab instances; I have to disable all functions when editing the core prefab asset, at least until Unity 2020.x maybe ships with ["in-context prefab mode"](https://forum.unity.com/threads/in-context-prefab-mode-preview-build.694348/)
-- if you need to re-use ivy across multiple scenes, it's much cleaner to export to .OBJ and _use the OBJ as the prefab_
-    - if you export OBJ into your project assets, Hedera can detect it and ask if you want to replace your ivy mesh with the OBJ mesh
-
-**avoid painting ivy on non-convex mesh colliders**
-- it's (mathematically, computationally) difficult to find the closest point on a non-convex mesh collider... Hedera just picks the closest mesh vertex, which will be glitchy on mesh colliders with sparse topology or long triangles
-
-**if ivy painting runs very slowly in the editor, try this:**
-- paint only one stroke at a time
-- turn off ``Make Mesh During Painting During Growth``, and manually generate the meshes after growth simulation is done
-- increase ``Ivy Step Distance``, ``Ivy Leaf Size``, or ``Simplify %``
-- decrease ``Length``, ``Max Branches``, ``Smooth #``, or ``Leaf Density``
+visit [the full troubleshooting and workflow page](https://github.com/radiatoryang/hedera/wiki/Troubleshooting-and-workflow-tips) for details, but in summary:
+- avoid making ivy objects into prefabs, if you want to reuse ivy meshes then export to OBJ instead
+- avoid painting ivy on non-convex mesh colliders, favor primitive colliders when possible
+- if painting runs slowly in the editor, there are ways of optimizing performance
 
 **to file a bug report,** create an [Issue](https://github.com/radiatoryang/hedera/issues) and include:
 - your operating system and Unity Editor version
