@@ -1,4 +1,4 @@
-<img width=320px align=right src=https://user-images.githubusercontent.com/2285943/60858537-c1559800-a1dc-11e9-81c6-495bf4ea13f6.gif>
+<img width=240px align=right src=https://user-images.githubusercontent.com/2285943/60858537-c1559800-a1dc-11e9-81c6-495bf4ea13f6.gif>
 
 Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 
