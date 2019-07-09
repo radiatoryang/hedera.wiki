@@ -14,8 +14,11 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 - once you're comfortable, try creating your own Ivy Profiles ``(Hedera > Create > Create New Ivy Profile...)`` and customize the settings
 
 ## tech support / troubleshooting
+**avoid making ivy objects into prefabs**
+- instead, export ivy to .OBJ and use that file as the prefab
+
 if ivy painting runs very slowly in the editor, you can try to speed it up:
-- only paint one stroke at a time
+- paint only one stroke at a time
 - turn off ``Make Mesh During Painting During Growth``, and manually generate the meshes after growth simulation is done
 - increase ``Ivy Step Distance``, ``Ivy Leaf Size``, or ``Simplify %``
 - decrease ``Length``, ``Max Branches``, ``Smooth #``, or ``Leaf Density``
