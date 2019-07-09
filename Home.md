@@ -29,7 +29,7 @@ to file a bug report, create an [Issue](https://github.com/radiatoryang/hedera/i
 
 Here's what the ivy settings panel looks like. All the settings have very detailed tooltips in-editor.
 
-<img width=350px hspace=16px align=left src=https://user-images.githubusercontent.com/2285943/60859566-3d51df00-a1e1-11e9-804e-028fa32db8ca.png>
+<img width=150px hspace=16px align=left src=https://user-images.githubusercontent.com/2285943/60859566-3d51df00-a1e1-11e9-804e-028fa32db8ca.png>
 
 ### Growth Sim
 These settings control and constrain the ivy's core structure.
@@ -53,11 +53,20 @@ These settings affect the ivy's "AI" and how it decides to grow.
 ### 3D Mesh Settings
 Controls how the ivy looks when you generate the 3D mesh.
 
+- **Branch Thickness:** how thick the diameter of the branch mesh should be
+- **Leaf Size Radius:** the radial size of each leaf, smaller leaves mean more leaves (because it needs to generate more leaves to maintain the same ratio of Leaf Density)
+- **Leaf Density %:** how much of each branch should be covered with leaves? higher values mean very bushy ivy plants
+- **Vertex Colors:** generates random vertex colors for each leaf quad, but make sure your shader supports vertex colors (fortunately, the default Hedera leaf shader does!)
+- **Branch Material, Leaf Material:** Hedera generates two meshes, a branch mesh and a leaf mesh, and these are the materials to apply to each mesh... if left blank, then it will use default Unity materials
 - **Name:** the template for naming ivy mesh objects, {0} means "branch count" and {1} means "seed position"
 - **Batching Static:** set ivy meshes as batching static, so Unity can batch similar ivy meshes together
 - **Lighting Static:** set ivy meshes as lighting static, so Unity can lightmap the meshes... when enabled, will also generate lightmap UV2s for the ivy mesh... note that this usually looks pretty bad unless your lightmap resolution is high enough, consider using direct lighting or light probes instead
 - **Mesh Compress:** compress ivy meshes when building out, can save you a lot of file size but high compression can introduce glitches in the mesh, especially if you want to preserve small details
 - **Cast Shadows:** sets the "Cast Shadows" setting on the ivy mesh renderers... setting this to "Off" can be a great framerate optimization, especially if you have a lot of ivy meshes
 - **Receive Shadows:** sets the "Receive Shadows" setting on the ivy mesh renderers
+- **Smooth Count:** how many subdivisions for Catmull-Rom smoothing, higher values basically multiply your branch mesh's vertex count, so make sure you use this in conjunction with Simplify %
+- **Simplify %:** how aggressively to optimize the mesh's vertex count / polycount while preserving the general shape... high percentages will result in glitching and loss of small details -- or even whole branches!
+- **Taper %:** branches generally "taper" and become thinner as they progress, which looks great on organic objects, but less on artificial or mechanical objects
+- **Leaf Sunlight %:** approximates how ivy wants to be in the sunlight, so redistributes more leaves on top of objects and fewer leaves underneath objects... also affects the facing of leaves, higher % means leaves face upwards more
 
 
