@@ -13,6 +13,12 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 - select an ivy game object, click ``Start Painting Ivy``, and paint in scene view
 - once you're comfortable, try creating your own Ivy Profiles ``(Hedera > Create > Create New Ivy Profile...)`` and customize the settings
 
+## advanced workflow tips and tricks
+
+- if you want full control over the ivy, disable the ivy simulation (uncheck the box below the "Paint" button)
+- if you want a specific shape, create a collider and paint ivy on it... and then delete the collider
+- you can paint bare branches, wires, ropes, and cables if you set Leaf Density to 0
+
 ## tech support / troubleshooting
 
 visit [the full troubleshooting and workflow page](https://github.com/radiatoryang/hedera/wiki/Troubleshooting-and-workflow-tips) for details, but in summary:
