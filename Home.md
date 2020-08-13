@@ -2,9 +2,9 @@
 
 Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 
-1. **Paint** the initial ivy and seed some plants, like a small clump or a long strand of ivy.
-2. _(optional)_ Run the **growth simulation**, where ivy "AI" will automatically try to explore and climb nearby colliders.
-3. **Generate 3D mesh** based on your paint stroke and the growth simulation. You can tweak the generation settings to try different styles of ivy, while keeping the same core ivy structure.
+1. **Paint** the initial ivy on anything with a 3D collider. (Box, Sphere, Capsule, Terrain, and Mesh Colliders are all supported.)
+2. _(optional)_ Run the **growth simulation**, where ivy "AI" will automatically try to explore and climb nearby colliders. Keep in mind, it's not very "smart", it's just a plant.
+3. **Generate 3D mesh** based on paint stroke and growth simulation. Tweak mesh settings to try different styles while keeping the same core ivy structure.
 4. _(optional)_ Merge multiple ivy plants or export the ivy to .OBJ
 
 ## quickstart
