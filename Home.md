@@ -7,9 +7,9 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 3. **Generate 3D mesh** based on paint stroke and growth simulation. Tweak mesh settings to try different styles while keeping the same core ivy structure.
 4. _(optional)_ Merge multiple ivy plants or export the ivy to .OBJ
 
-## installation
+# Installation
 
-### UNITY PACKAGE MANAGER (recommended)
+## UNITY PACKAGE MANAGER (recommended)
 
 1. copy this URL: ``https://github.com/radiatoryang/hedera.git``
 2. in Unity menu bar, go to ``Window > Package Manager``
@@ -17,25 +17,25 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 4. paste URL from step 1 into the URL box and click ``Add``
 5. Hedera will now automatically update from GitHub
 
-### MANUAL INSTALL (import .unitypackage)
+## MANUAL INSTALL (import .unitypackage)
 
 1. download the .unitypackage from Releases https://github.com/radiatoryang/hedera/releases
 2. in Unity menu bar, go to ``Assets > Import Package > Custom Package...`` and select the .unitypackage file
 
-## quickstart
+# Quickstart
 
 1. **IMPORTANT: if installing via Unity Package Manager, make sure you click ``Samples`` and import the default ivy profiles and textures**
 2. in Unity menu bar, go to ``Hedera > Open HederaExampleScene.unity``
 - select an ivy game object, click ``Start Painting Ivy``, and paint in scene view
 - once you're comfortable, try creating your own Ivy Profiles ``(Hedera > Create > Create New Ivy Profile...)`` and customize the settings
 
-## advanced workflow tips and tricks
+# Workflow tips and tricks
 
 - if you want full control over where the ivy goes, disable the ivy simulation (uncheck the box below the "Paint" button)
 - if you want a specific shape, create a collider and paint ivy on it... and then delete the collider
 - you can paint bare branches, wires, ropes, and cables if you set Leaf Density to 0
 
-## tech support / troubleshooting
+# Support / Troubleshooting
 
 visit [the full troubleshooting and workflow page](https://github.com/radiatoryang/hedera/wiki/Troubleshooting-and-workflow-tips) for details, but in summary:
 - avoid making ivy objects into prefabs; to reuse ivy meshes, export to OBJ instead
