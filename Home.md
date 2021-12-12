@@ -12,17 +12,19 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 ## UNITY PACKAGE MANAGER (recommended)
 
 1. copy this URL: ``https://github.com/radiatoryang/hedera.git``
-2. in Unity menu bar, go to ``Window > Package Manager``
-3. in Unity Package Manager, click ``(+ button) > Add package from Git URL...``
+2. in Unity menu bar, go to ``Window > Package Manager`` [(info / help for Unity Package Manager)](https://docs.unity3d.com/Manual/Packages.html)
+3. in Unity Package Manager, click ``(+ button) > Add package from Git URL...`` [(info / troubleshooting Git URL packages in Unity)](https://docs.unity3d.com/Manual/upm-ui-giturl.html)
 4. paste URL from step 1 into the URL box and click ``Add``
 5. Hedera will now automatically update from GitHub
+
+![screenshot of Unity Package Manager Git URL UI](https://docs.unity3d.com/uploads/Main/PackageManagerUI-GitURLPackageButton-Add.png)
 
 # Quickstart
 
 1. **IMPORTANT: if installing via Unity Package Manager, make sure you click ``Samples`` and import the default ivy profiles and textures**
 2. in Unity menu bar, go to ``Hedera > Open HederaExampleScene.unity``
 - select an ivy game object, click ``Start Painting Ivy``, and paint in scene view
-- once you're comfortable, try creating your own Ivy Profiles ``(Hedera > Create > Create New Ivy Profile...)`` and customize the settings
+- once you're comfortable, try modding an existing ivy profile, or create your own ivy profile ``(Hedera > Create > Create New Ivy Profile...)``
 
 # Workflow tips and tricks
 
