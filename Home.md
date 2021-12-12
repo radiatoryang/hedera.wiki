@@ -17,11 +17,6 @@ Hedera is a 3D ivy painting tool for Unity. Here's the general **workflow**:
 4. paste URL from step 1 into the URL box and click ``Add``
 5. Hedera will now automatically update from GitHub
 
-## MANUAL INSTALL (import .unitypackage)
-
-1. download the .unitypackage from Releases https://github.com/radiatoryang/hedera/releases
-2. in Unity menu bar, go to ``Assets > Import Package > Custom Package...`` and select the .unitypackage file
-
 # Quickstart
 
 1. **IMPORTANT: if installing via Unity Package Manager, make sure you click ``Samples`` and import the default ivy profiles and textures**
